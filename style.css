@@ -212,9 +212,10 @@ button {
 .hero-text h1 {
     font-family: clash;
     font-size: clamp(36px, 4.86vw, 70px);
-    line-height: 1.15;
     font-weight: 600;
     margin-bottom: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
 }
 
 .hero-text h1 span {
@@ -301,9 +302,11 @@ button {
 .features h2 {
     font-family: clash;
     font-size: clamp(32px, 3.2vw, 46px);
-    font-weight: 700;
-    line-height: 1.5;
+    font-weight: 500;
     margin-bottom: 48px;
+    font-size: 46px;
+    line-height: 100%;
+    letter-spacing: 0%;
 }
 
 .features h2 span {
@@ -350,7 +353,7 @@ button {
     font-family: "Work Sans", sans-serif;
     font-weight: 400;
     font-size: 16px;
-    color: var(--gray);
+    color: #1E1E1E;
     line-height: 24px;
     max-width: 410px;
 }
@@ -397,15 +400,18 @@ button {
 
 .section-heading {
     text-align: center;
-    max-width: 720px;
+    max-width: 980px;
     margin: 0 auto 30px;
 }
 
 .section-heading h2 {
-    font-size: clamp(32px, 3.2vw, 44px);
-    font-weight: 700;
+    font-family: clash;
+    font-size: clamp(32px, 3.2vw, 46px);
+    font-weight: 500;
     letter-spacing: -0.5px;
     margin-bottom: 22px;
+    line-height: 100%;
+    letter-spacing: 0%;
 }
 
 .section-heading span {
@@ -413,9 +419,13 @@ button {
 }
 
 .section-heading p {
-    font-size: 14px;
-    color: #333;
-    line-height: 1.7;
+    font-family: "Work Sans", sans-serif;
+    color: #1E1E1E;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-align: center;
 }
 
 .product-grid {
@@ -452,16 +462,22 @@ button {
 }
 
 .product-card h3 {
-    font-size: 17px;
-    font-weight: 500;
+    font-family: "Work Sans", sans-serif;
     color: var(--black);
     margin-bottom: 8px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0%;
 }
 
 .product-card p {
-    font-size: 15px;
-    font-weight: 700;
+    font-family: "Work Sans", sans-serif;
     color: var(--black);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0%;
 }
 
 .pink {
@@ -511,11 +527,14 @@ button {
 }
 
 .footer-about p {
-    font-size: 13px;
+    font-family: "Work Sans", sans-serif;
     color: #444444;
-    line-height: 1.75;
     margin-top: 22px;
     max-width: 315px;
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: 0%;
 }
 
 .footer-column {
@@ -525,18 +544,21 @@ button {
 }
 
 .footer-column h3 {
-    font-size: 22px;
     font-weight: 700;
     color: var(--purple);
     margin-bottom: 10px;
+    font-size: 26px;
+    line-height: 100%;
+    letter-spacing: 0%;
 }
 
 .footer-column a {
-    font-size: 14px;
-    font-weight: 400;
     color: #444444;
-    line-height: 1.5;
     transition: color 0.3s;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0%;
 }
 
 .footer-column a:hover {
