@@ -8,6 +8,11 @@
     box-sizing: border-box;
 }
 
+@font-face {
+    font-family: clash;
+    src: url(ClashDisplay-Variable.ttf);
+}
+
 :root {
     --purple: #8728ed;
     --yellow: #ffc400;
@@ -205,10 +210,10 @@ button {
 }
 
 .hero-text h1 {
-    font-size: clamp(40px, 5vw, 60px);
+    font-family: clash;
+    font-size: clamp(36px, 4.86vw, 70px);
     line-height: 1.15;
-    font-weight: 750;
-    letter-spacing: -2px;
+    font-weight: 600;
     margin-bottom: 32px;
 }
 
@@ -217,9 +222,9 @@ button {
 }
 
 .hero-text p {
-    font-size: 16px;
+    font-size: clamp(1.25rem, 0.15rem, 4.375rem);
     font-weight: 400;
-    line-height: 1.5;
+    line-height: 28px;
     color: #333;
     max-width: 540px;
     margin-bottom: 28px;
@@ -228,7 +233,7 @@ button {
 .main-btn {
     background: var(--yellow);
     padding: 14px 30px;
-    font-size: 12px;
+    font-size: 16px;
     font-weight: 700;
     box-shadow: 0 5px 12px rgba(255, 196, 0, 0.12);
     transition: 0.3s;
@@ -275,14 +280,29 @@ button {
 
 .features-text {
     flex: 1;
-    max-width: 540px;
+    max-width: 610px;
+
+    h3 {
+        font-weight: 600;
+        font-size: 26px;
+        line-height: 28px;
+        letter-spacing: 0%;
+        margin-bottom: 16px;
+    }
+
+    p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0%;
+    }
 }
 
 .features h2 {
-    font-size: clamp(32px, 3.2vw, 44px);
+    font-family: clash;
+    font-size: clamp(32px, 3.2vw, 46px);
     font-weight: 700;
-    line-height: 1.18;
-    letter-spacing: -0.5px;
+    line-height: 1.5;
     margin-bottom: 48px;
 }
 
@@ -292,7 +312,7 @@ button {
 
 .feature-item {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 24px;
     margin-bottom: 34px;
 }
@@ -302,8 +322,8 @@ button {
 }
 
 .feature-icon {
-    min-width: 64px;
-    height: 64px;
+    min-width: 80px;
+    height: 80px;
     background: var(--yellow);
     display: flex;
     align-items: center;
@@ -312,22 +332,26 @@ button {
 }
 
 .feature-icon img {
-    width: 32px;
-    height: 32px;
+    width: 44px;
+    height: 44px;
     object-fit: contain;
 }
 
 .feature-info h3 {
-    font-size: 19px;
-    font-weight: 700;
+    font-family: "Work Sans", sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 28px;
     color: var(--black);
     margin-bottom: 10px;
 }
 
 .feature-info p {
-    font-size: 13.5px;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
     color: var(--gray);
-    line-height: 1.65;
+    line-height: 24px;
     max-width: 410px;
 }
 
